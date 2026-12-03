@@ -7,7 +7,7 @@ permalink: /talks_writing/
 ## Talks & Writing
 
 *Talks*
-* UM Student Dynamics/ Geometry/ Topology: [The Steinberg module of the mapping class group of a surface](https://gahlshemy.github.io/Dec_2_Student_DGT_3.pdf) (Dec 2026)
+* UM Student Dynamics/ Geometry/ Topology: [The Steinberg module of the mapping class group of a surface](https://gahlshemy.github.io/Dec_2_Student_DGT_real.pdf) (Dec 2026)
 * [Configuration Spaces Summer School 2026](https://websites.umich.edu/~jchw/SummerSchool2026/SummerSchool2026.html): Braid groups ([slides](https://gahlshemy.github.io/braidgrps-compressed.pdf))
 * UM Student Dynamics/ Geometry/ Topology: [Configuration spaces & braid groups](https://gahlshemy.github.io/braids&config_notes.pdf) (Mar 2026)
 * UM Student Dynamics/ Geometry/ Topology: An introduction to operads (Nov 2025)
